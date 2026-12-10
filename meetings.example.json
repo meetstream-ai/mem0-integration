@@ -1,0 +1,21 @@
+{
+  "meetings": {
+    "SOURCE_BOT_ID": {
+      "workspace": "example-workspace",
+      "opt_in": true,
+      "speakers": {
+        "100": "speaker-demo"
+      },
+      "share_with_workspace": false
+    },
+    "FOLLOWUP_BOT_ID": {
+      "workspace": "example-workspace",
+      "opt_in": true,
+      "token_env": "MIA_FOLLOWUP_TOKEN",
+      "private_audience": "speaker-demo",
+      "room_releases": [
+        "REVIEWED_SOURCE_ID"
+      ]
+    }
+  }
+}
